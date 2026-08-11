@@ -1,13 +1,4 @@
-<file name=0 path=/Users/zhengshenhao/Developer/Projects/enterprise-flow/README.md># 🚀 EnterpriseFlow · 流程协作平台（React + Monorepo）
-
-![React](https://img.shields.io/badge/React-18-blue)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.x-blue)
-![Vite](https://img.shields.io/badge/Vite-fast-yellow)
-![Zustand](https://img.shields.io/badge/Zustand-State-orange)
-![Ant Design](https://img.shields.io/badge/AntDesign-UI-red)
-![Monorepo](https://img.shields.io/badge/Monorepo-pnpm-green)
-
-EnterpriseFlow 是一个 **面向企业复杂业务流程的前端流程协作 SaaS 平台**，  
+一个 **面向企业复杂业务流程的前端流程协作 SaaS 平台**，  
 支持通过 **可视化方式定义业务流程**，并完成 **多角色审批流转、流程追踪与数据展示**。
 
 平台覆盖 **流程设计 → 员工申请 → 审批流转 → 数据看板** 的完整闭环，  
@@ -15,7 +6,7 @@ EnterpriseFlow 是一个 **面向企业复杂业务流程的前端流程协作 S
 
 ---
 
-## 🧩 项目整体能力
+## 项目整体
 
 - 可视化流程设计器（低代码建模）
 - 条件网关（金额 / 天数等动态分支）
@@ -28,7 +19,7 @@ EnterpriseFlow 是一个 **面向企业复杂业务流程的前端流程协作 S
 
 ---
 
-## ✨ 核心功能
+##  核心功能
 
 ### 1️⃣ 流程设计器（Designer）
 
@@ -44,7 +35,7 @@ EnterpriseFlow 是一个 **面向企业复杂业务流程的前端流程协作 S
 - **流程定义态 / 运行态彻底分离**
 - 发布前执行流程合法性校验（断路 / 死路 / 默认路径）
 
-📸 示例：
+示例：
 ![Designer](apps/saas-platform/assets/designer.png)
 
 ---
@@ -56,7 +47,7 @@ EnterpriseFlow 是一个 **面向企业复杂业务流程的前端流程协作 S
   - 若流程中存在金额 / 天数条件，才显示对应输入框
 - 实时预览审批路径（基于运行时条件计算）
 
-📸 示例：
+示例：
 ![Apply](apps/saas-platform/assets/apply.png)
 
 ---
@@ -76,10 +67,10 @@ EnterpriseFlow 是一个 **面向企业复杂业务流程的前端流程协作 S
   - 当前审批节点与可操作按钮（同意 / 拒绝）
   - 完整审批时间线（提交 / 审批 / 驳回）
 
-📸 示例：
+ 示例：
 ![Approval](apps/saas-platform/assets/approval.png)
 
-📸 示例（审批详情）：
+ 示例（审批详情）：
 ![Approval Detail](apps/saas-platform/assets/approval-detail.png)
 
 ---
@@ -92,7 +83,7 @@ EnterpriseFlow 是一个 **面向企业复杂业务流程的前端流程协作 S
   - 流程状态
   - 提交时间
 
-📸 示例：
+ 示例：
 ![My Applications](apps/saas-platform/assets/my-applications.png)
 
 ---
@@ -108,21 +99,21 @@ EnterpriseFlow 是一个 **面向企业复杂业务流程的前端流程协作 S
 
 ---
 
-## 🛠 技术栈
+##  技术栈
 
-- **前端框架**：React 18 + TypeScript
+- **前端框架**：React  + TypeScript
 - **构建工具**：Vite
-- **UI 组件库**：Ant Design 5
+- **UI 组件库**：Ant Design
 - **状态管理**：Zustand
-- **路由管理**：React Router v6（懒加载）
-- **请求管理**：Axios（二次封装）
+- **路由管理**：React Router 
+- **请求管理**：Axios
 - **工程管理**：pnpm + Monorepo
 
 ---
 
-## 🚀 工程亮点
+##  工程亮点
 
-### 🔐 路由懒加载 & 动态权限控制
+###  路由懒加载 & 动态权限控制
 
 - React.lazy + Suspense 实现路由级拆包
 - ProtectedRoute 基于角色控制访问权限
@@ -143,7 +134,7 @@ const Approval = React.lazy(() => import("../pages/Approval"));
 
 ---
 
-### ⚙️ Axios 二次封装（工程级）
+###  Axios 二次封装（工程级）
 
 - 统一接口返回结构（code / message / data）
 - 请求 / 响应拦截器
@@ -158,7 +149,7 @@ const Approval = React.lazy(() => import("../pages/Approval"));
 
 ---
 
-## 🧱 Monorepo 架构设计（pnpm）
+##  Monorepo 架构设计（pnpm）
 
 ```
 apps/
@@ -185,7 +176,7 @@ packages/
 
 ---
 
-## 🧠 架构设计理念
+##  架构设计理念
 
 - **设计器 ≠ 业务**
 - **流程定义 ≠ 流程实例**
@@ -194,7 +185,7 @@ packages/
 
 ---
 
-## ▶️ 本地运行
+## ▶ 本地运行
 
 ```bash
 pnpm install
@@ -206,18 +197,4 @@ pnpm dev
 pnpm -r build
 ```
 
----
-
-## 📌 说明
-
-本项目为 **课程实践 + 工程能力展示项目**，  
-重点在于 **工程分层、模型设计与可扩展性**，而非页面数量。
-
-后续可扩展：
-- 后端服务接入
-- BPMN 兼容
-- 流程回滚 / 撤回
-- 权限策略引擎
-
----
 
